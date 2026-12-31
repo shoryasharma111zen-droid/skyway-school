@@ -249,7 +249,6 @@ document.addEventListener("DOMContentLoaded", () => {
   if (footerCredit && !document.getElementById("devHintText")) {
     const hint = document.createElement("div");
     hint.id = "devHintText";
-    hint.textContent = "To open Developer Page, click it 5 times";
     hint.style.cssText =
       "font-size:0.75rem; opacity:0.85; margin-top:6px; margin-bottom:2px; letter-spacing:0.3px; color:#fdd835;";
     footerCredit.parentNode.insertBefore(hint, footerCredit);
